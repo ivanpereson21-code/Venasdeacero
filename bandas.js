@@ -23,7 +23,7 @@ const BANDAS=[
    "foto-3e9fcb37.webp",
    "foto-8e850e24.webp"
   ],
-  "texto": "<img alt=\"Logo de Sahira Wilds\" class=\"lg\" src=\"foto-8e850e24.webp\"/><p>Nace en 2025 como el sueño de un grupo de amigos con trayectoria en la escena santafesina, y ese año debuta a sala repleta. En 2026 abrió con un show en Tribus y editó de forma independiente <em>Euforia Moderna</em>: tres temas con sus videos, que forman una trilogía en modo historia producida por la propia banda. Hoy prepara su próximo material.</p><ul><li>Maximiliano Antonini: voz</li><li>Renzo Pozzo: guitarra</li><li>José Ignacio Reynoso: bajo</li><li>Gabriel Mansilla: batería</li></ul>",
+  "texto": "<p>Nace en 2025 como el sueño de un grupo de amigos con trayectoria en la escena santafesina, y ese año debuta a sala repleta. En 2026 abrió con un show en Tribus y editó de forma independiente <em>Euforia Moderna</em>: tres temas con sus videos, que forman una trilogía en modo historia producida por la propia banda. Hoy prepara su próximo material.</p><ul><li>Maximiliano Antonini: voz</li><li>Renzo Pozzo: guitarra</li><li>José Ignacio Reynoso: bajo</li><li>Gabriel Mansilla: batería</li></ul>",
   "links": [
    [
     "Instagram",
@@ -70,7 +70,7 @@ const BANDAS=[
    "foto-3d200a7a.webp",
    "foto-a3ef0b48.webp"
   ],
-  "texto": "<img alt=\"Logo de Astro Bonzo\" class=\"lg\" src=\"foto-a3ef0b48.webp\"/><p>Nació a principios de 2007, fundada por el guitarrista Cristian \"Matt Hungo\" Deicas junto a Agustín Ferrero, Francisco Russillo y Adrián Perren. Editó de forma independiente <em>Astro Bonzo</em> (2007), <em>Te llena de rock</em> (2010), <em>Electrocutar</em> (2015), el EP acústico <em>Refugio</em> (2016) y <em>Terrenal y galáctico</em> (2024).</p><p>Participó en la película <em>65/75: Comarca Beat</em>, sobre el nacimiento del rock santafesino, y según cuenta la banda, Andrés Calamaro la cita seguido entre sus favoritas. Volvió en 2020 con nueva formación y en 2025 regresó su cantante original.</p><ul><li>Agustín \"Flaco\" Ferrero: voz</li><li>Cristian Deicas: guitarra</li><li>Matías Ocampo: bajo</li><li>Pulpo Menna: batería</li></ul>",
+  "texto": "<p>Nació a principios de 2007, fundada por el guitarrista Cristian \"Matt Hungo\" Deicas junto a Agustín Ferrero, Francisco Russillo y Adrián Perren. Editó de forma independiente <em>Astro Bonzo</em> (2007), <em>Te llena de rock</em> (2010), <em>Electrocutar</em> (2015), el EP acústico <em>Refugio</em> (2016) y <em>Terrenal y galáctico</em> (2024).</p><p>Participó en la película <em>65/75: Comarca Beat</em>, sobre el nacimiento del rock santafesino, y según cuenta la banda, Andrés Calamaro la cita seguido entre sus favoritas. Volvió en 2020 con nueva formación y en 2025 regresó su cantante original.</p><ul><li>Agustín \"Flaco\" Ferrero: voz</li><li>Cristian Deicas: guitarra</li><li>Matías Ocampo: bajo</li><li>Pulpo Menna: batería</li></ul>",
   "links": [
    [
     "Instagram",
@@ -90,7 +90,7 @@ const BANDAS=[
    "foto-64315273.webp",
    "foto-a3d090d4.webp"
   ],
-  "texto": "<img alt=\"Logo de Carneviva\" class=\"lg\" src=\"foto-a3d090d4.webp\"/><p>Letras provocadoras y un sonido propio dentro del rock. Se formó a comienzos de 1990 con Gustavo \"Tavo\" Angelini, Lucio Venturini y Daniel Ferronato, y sus giras llegaron a Córdoba, Buenos Aires y Brasil.</p><p>Discos: <em>Carneviva en carne viva</em> (1990), <em>En el límite de la piel</em> (1991), <em>Curtido</em> (1993), <em>Hígado de bronce, parte I</em> (2003) y <em>Vivo en el viento</em> (2008).</p><p>En 2007, tras unos años de pausa, volvió con Emiliano Yellati en bajo y Facundo Gorostiza en guitarra, y cerró el Festival de Primavera de Santa Fe ante 15 mil personas.</p>",
+  "texto": "<p>Letras provocadoras y un sonido propio dentro del rock. Se formó a comienzos de 1990 con Gustavo \"Tavo\" Angelini, Lucio Venturini y Daniel Ferronato, y sus giras llegaron a Córdoba, Buenos Aires y Brasil.</p><p>Discos: <em>Carneviva en carne viva</em> (1990), <em>En el límite de la piel</em> (1991), <em>Curtido</em> (1993), <em>Hígado de bronce, parte I</em> (2003) y <em>Vivo en el viento</em> (2008).</p><p>En 2007, tras unos años de pausa, volvió con Emiliano Yellati en bajo y Facundo Gorostiza en guitarra, y cerró el Festival de Primavera de Santa Fe ante 15 mil personas.</p>",
   "links": [
    [
     "Spotify",
@@ -106,7 +106,7 @@ const BANDAS=[
    "foto-628cb2c0.webp",
    "foto-5345d8df.webp"
   ],
-  "texto": "<img alt=\"Logo de Santos Criminales\" class=\"lg\" src=\"foto-5345d8df.webp\"/><p>Con base en el rock santafesino de los 90 y principios de los 2000, sus letras se inspiran en personajes y escenarios locales e internacionales, y en la llamada \"literatura maldita\".</p><p>En julio de 2025 lanzó <em>Genocidio Baby Rock (Capítulo 1)</em>, cuatro canciones propias grabadas, mezcladas y masterizadas en Santa Fe por Federico Teiler. Prepara el Capítulo 2, con otros cuatro temas.</p>",
+  "texto": "<p>Con base en el rock santafesino de los 90 y principios de los 2000, sus letras se inspiran en personajes y escenarios locales e internacionales, y en la llamada \"literatura maldita\".</p><p>En julio de 2025 lanzó <em>Genocidio Baby Rock (Capítulo 1)</em>, cuatro canciones propias grabadas, mezcladas y masterizadas en Santa Fe por Federico Teiler. Prepara el Capítulo 2, con otros cuatro temas.</p>",
   "links": [
    [
     "Instagram",
@@ -148,3 +148,8 @@ const BANDAS=[
   "links": []
  }
 ];
+
+// Directorio de bandas santafesinas de "La Calaca" (fuente)
+"Abre|Aliados del Destino|Amelia|Anti Politicos|Astro Bonzo|Badú Pop|Balú|Bajo Presion|Bichos de Candy|Blackend|Boreal|Butumbaba|Cabezones|Cacique Requena|Capital|Chaco|Chau Con Vos|Chino Mansutti y Los Refutadores del Pensamiento=chinomansutti|Clase X|Coda|Cojera de Mono|Colerico Buda|Contragolpe|Cosmudus|Cruel Orquesta|Cruz del Sur|Cuatro Cuartos|Dante Leonel|Delfino Flow|Diamantina|Dominó|Drakkar|Dr. Donado|Dunas de Marte|Ella Está Tatuada|Enigmatica|Enterluz|Erre Hache (RH)=errehache|Eterna Siesta|Exilio|Éxodo|Experimento Negro|Fabiana Paulón|Famélicos|Fear Me December|Fingerling|Gastro|GBRL|Gen Boliviano|Gol de Chancho|Gris Cadillack|Hormigon Armado|Infusión kamachui|Invisibles|Juane Voutat|Km 19 - Kilómetro 19=km19|Kamalote|Kármhasis|Kodomo Lion Anisong|La Gran Siete|La Orden de Fauno|La Otra Curda|La Verde|La Vieja|La Santa Fe Blues Band|Las Garras de Betún|Legend|Leo Ramallo|Líquido Sagrado|Los Cohibas|Los Hyde|Los Ranser|Los Todopantalla|Luces Blancas|Mambonegro|Manga|Marte a Tierra|Mëdula|Mili de pro|Mo´Blues|Moen|Nada Mas y Nada Menos|Naim|Nemesis|Nico Gomez|Nitroplan|Nuez|ÑÑÑÑ|Órfico|Otamendi javier Orquesta|Ozono Baby|Palo Verde|Parteplaneta|Particulares Rockin´Orquesta|Pasamanos|Perpetual Desolation|Pocas Palabras|Poder Natural|Projekto Sendecida|Red Mosquito|Regios|RudeBoy Luchiano|Salta la Rana|Salvador Bachiller|Santa Fe Ska|SanJacinto|Sanjo|Segades|Sendero de Traición|Sig Ragga|Simerians|Sin Toma Dos|Skamas|Solo Un Recuerdo|Sonen Raíz|Sonido Lila|Subliminal Rap|Sulmenage|Surfin Ramones|Veneno Verdadero|The Estigma|Toponauta|Tramontinas|Trinchera|Utopa|Victorina Sanada|Venas|Voraz Raso|Weelaf Rock|Woareber|Ziberia".split("|").forEach(x=>{const [nombre,slug]=x.split("=");if(BANDAS.some(b=>b.nombre===nombre))return;
+const url="https://rocksantafesino.tumblr.com/"+(slug||nombre.normalize("NFD").toLowerCase().replace(/[^a-z0-9]/g,""));
+BANDAS.push({nombre,genero:"Directorio La Calaca",estado:"",fotos:[],texto:"<p>Fuente: Directorio de Bandas Santafesinas de La Calaca.</p>",links:[["Ver su ficha",url],["¿Es tu banda? Actualizala","https://ig.me/m/venasdeaceroradio"]]})});
