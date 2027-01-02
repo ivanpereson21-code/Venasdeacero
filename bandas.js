@@ -162,3 +162,5 @@ links:[["Facebook","http://www.facebook.com/pages/TRAMONTINAS-PUNK-ROCK/25208039
 ].forEach(f=>Object.assign(BANDAS.find(b=>b.nombre===f.nombre),f));
 BANDAS.forEach(b=>{if(["Butumbaba","Tramontinas"].includes(b.nombre))b.estado="historica"});
 BANDAS.forEach(b=>{if(b.nombre==="Butumbaba")b.fotos=["foto-butumbaba.webp"];if(b.nombre==="Tramontinas")b.fotos=["foto-tramontinas.webp","foto-tramontinas-disco.webp"];if(b.nombre==="Carneviva")b.estado="historica"});
+// Actualizaciones de fichas: van al formulario
+BANDAS.forEach(b=>{const u="https://tally.so/r/J1LP9r";b.links=b.links.filter(l=>!/ig\.me/.test(l[1])&&l[1]!==u);b.links.push(["¿Es tu banda? Actualizala",u])});
