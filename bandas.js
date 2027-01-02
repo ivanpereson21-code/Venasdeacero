@@ -164,3 +164,6 @@ BANDAS.forEach(b=>{if(["Butumbaba","Tramontinas"].includes(b.nombre))b.estado="h
 BANDAS.forEach(b=>{if(b.nombre==="Butumbaba")b.fotos=["foto-butumbaba.webp"];if(b.nombre==="Tramontinas")b.fotos=["foto-tramontinas.webp","foto-tramontinas-disco.webp"];if(b.nombre==="Carneviva")b.estado="historica"});
 // Actualizaciones de fichas: van al formulario
 BANDAS.forEach(b=>{const u="https://tally.so/r/J1LP9r";b.links=b.links.filter(l=>!/ig\.me/.test(l[1])&&l[1]!==u);b.links.push(["¿Es tu banda? Actualizala",u])});
+Object.assign(BANDAS.find(b=>b.nombre==="Abre"),{genero:"Rock y pop",
+texto:"<p>Nació a fines de 2008 en Santa Fe, con músicos que ya venían de otros proyectos. En 2011 editó <em>Once veces otra vez</em>, canciones propias sobre historias cotidianas, inquietudes y sueños. Tras cambios de formación, incluida una etapa como trío, en 2015 llegó <em>Adelante</em>, un disco que muestra otra mirada sin perder su impronta.</p><p>Formación 2016: Gabriel Carballo (guitarra y voz), Dante Fessia (bajo y coros), Javier «Sipo» Hipólito (guitarra y coros) y Javier Sabbione (batería y coros).</p>",
+links:[["YouTube","https://www.youtube.com/channel/UCwUZsnqgJOniKSkpF7GcmKA"],["¿Es tu banda? Actualizala","https://tally.so/r/J1LP9r"]]});
