@@ -167,3 +167,13 @@ BANDAS.forEach(b=>{const u="https://tally.so/r/J1LP9r";b.links=b.links.filter(l=
 Object.assign(BANDAS.find(b=>b.nombre==="Abre"),{genero:"Rock y pop",
 texto:"<p>Nació a fines de 2008 en Santa Fe, con músicos que ya venían de otros proyectos. En 2011 editó <em>Once veces otra vez</em>, canciones propias sobre historias cotidianas, inquietudes y sueños. Tras cambios de formación, incluida una etapa como trío, en 2015 llegó <em>Adelante</em>, un disco que muestra otra mirada sin perder su impronta.</p><p>Formación 2016: Gabriel Carballo (guitarra y voz), Dante Fessia (bajo y coros), Javier «Sipo» Hipólito (guitarra y coros) y Javier Sabbione (batería y coros).</p>",
 links:[["YouTube","https://www.youtube.com/channel/UCwUZsnqgJOniKSkpF7GcmKA"],["¿Es tu banda? Actualizala","https://tally.so/r/J1LP9r"]]});
+Object.assign(BANDAS.find(b=>b.nombre==="Anti Politicos"),{genero:"Punk rock",
+texto:"<p>La formaron a fines de 2006 el Porra y el Flaco Cabrera, y salió a tocar por salas, pubs y clubes de Santa Fe. En 2008 renovó su formación, sumó a Tuto Parra como cantante y pasó por la S de Boulevard y el centro cultural Birri. Cuando Tuto se alejó, el Porra tomó la voz.</p><p>Formación 2009: Porra (bajo y voz), Negro (primera guitarra y coros), Ricky (guitarra) y Lucho (batería).</p>",
+links:[["Nota de 2009","https://rockerosextremos.blogspot.com/2009/05/anti-politicos-punk-rock-sta-fe.html"],["¿Es tu banda? Actualizala","https://tally.so/r/J1LP9r"]]});
+const act="https://tally.so/r/J1LP9r";
+Object.assign(BANDAS.find(b=>b.nombre==="Aliados del Destino"),{genero:"Rock nacional",fotos:["foto-aliados.webp"],
+texto:"<p>Nació a principios de 2012 con músicos de Candioti y Nelson. Desde entonces se presentó en Laguna Paiva, Nelson, Videla, Crespo, Recreo y Santa Fe, entre otras localidades.</p><p>Integrantes: Juan Manuel Colombara (voz), Leonel Ascona (guitarra eléctrica), Amílcar Nicola (guitarra acústica), Waldemar Fernández (bajo) y Emanuel Ramallo (batería).</p>",
+links:[["Fuente: La Calaca","https://rocksantafesino.tumblr.com/aliadosdeldestino"],["¿Es tu banda? Actualizala",act]]});
+Object.assign(BANDAS.find(b=>b.nombre==="Amelia"),{genero:"Metalcore y deathcore",fotos:["foto-amelia.webp"],
+texto:"<p>Surgió en marzo de 2013, tras la separación de la banda de metalcore Contra Toda Tormenta. Pasó ese año entre ensayos y demos, y a fines de 2013 renovó parte de su formación con ex integrantes de Solo Un Recuerdo. En 2014 empezó a grabar un EP.</p><p>Formación 2014: Damián Nickle (voz), Ian Álvarez (guitarra principal), Juan Mendoza Roldán (guitarra), Billy Guzmán (bajo) y Jonatan Viñaveya (batería).</p>",
+links:[["Fuente: La Calaca","https://rocksantafesino.tumblr.com/amelia"],["¿Es tu banda? Actualizala",act]]});
