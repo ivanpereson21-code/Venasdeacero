@@ -177,3 +177,6 @@ links:[["Fuente: La Calaca","https://rocksantafesino.tumblr.com/aliadosdeldestin
 Object.assign(BANDAS.find(b=>b.nombre==="Amelia"),{genero:"Metalcore y deathcore",fotos:["foto-amelia.webp"],
 texto:"<p>Surgió en marzo de 2013, tras la separación de la banda de metalcore Contra Toda Tormenta. Pasó ese año entre ensayos y demos, y a fines de 2013 renovó parte de su formación con ex integrantes de Solo Un Recuerdo. En 2014 empezó a grabar un EP.</p><p>Formación 2014: Damián Nickle (voz), Ian Álvarez (guitarra principal), Juan Mendoza Roldán (guitarra), Billy Guzmán (bajo) y Jonatan Viñaveya (batería).</p>",
 links:[["Fuente: La Calaca","https://rocksantafesino.tumblr.com/amelia"],["¿Es tu banda? Actualizala",act]]});
+BANDAS.push({nombre:"Roedores",genero:"Rock",estado:"",fotos:["foto-roedores.webp"],
+texto:"<p>Banda formada en 2004, con influencias de los Rolling Stones, AC/DC, The Doors, Jóvenes Pordioseros y Viejas Locas.</p>",
+links:[["¿Es tu banda? Actualizala","https://tally.so/r/J1LP9r"]]});
