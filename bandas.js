@@ -1,0 +1,150 @@
+// Una banda por bloque. estado: "activa", "historica" o "activa historica"
+const BANDAS=[
+ {
+  "nombre": "NOISE",
+  "genero": "Rock pesado y metal",
+  "estado": "activa",
+  "fotos": [
+   "foto-54fc12c3.webp"
+  ],
+  "texto": "<p>Banda de cinco integrantes que cruza rock pesado, metal y dinámicas contundentes, con foco en composiciones directas y puesta en escena. Nació como proyecto entre 2012 y 2013 y adoptó su nombre en 2018. Hoy está grabando su álbum.</p><ul><li>Erick Padilla: voz y guitarra</li><li>Marcos Ramírez: guitarra líder</li><li>Matías Barragán: bajo y coros</li><li>Ulises Coletti: batería</li><li>Luis Milesi: teclados y sintetizadores</li></ul>",
+  "links": [
+   [
+    "Escuchá y seguí a NOISETodos sus links",
+    "https://linktr.ee/NOISEarg"
+   ]
+  ]
+ },
+ {
+  "nombre": "Sahira Wilds",
+  "genero": "Rock and roll moderno y nocturno",
+  "estado": "activa",
+  "fotos": [
+   "foto-3e9fcb37.webp",
+   "foto-8e850e24.webp"
+  ],
+  "texto": "<img alt=\"Logo de Sahira Wilds\" class=\"lg\" src=\"foto-8e850e24.webp\"/><p>Nace en 2025 como el sueño de un grupo de amigos con trayectoria en la escena santafesina, y ese año debuta a sala repleta. En 2026 abrió con un show en Tribus y editó de forma independiente <em>Euforia Moderna</em>: tres temas con sus videos, que forman una trilogía en modo historia producida por la propia banda. Hoy prepara su próximo material.</p><ul><li>Maximiliano Antonini: voz</li><li>Renzo Pozzo: guitarra</li><li>José Ignacio Reynoso: bajo</li><li>Gabriel Mansilla: batería</li></ul>",
+  "links": [
+   [
+    "Instagram",
+    "https://instagram.com/Sahirawilds"
+   ],
+   [
+    "YouTube",
+    "https://youtube.com/@Sahirawilds"
+   ],
+   [
+    "Spotify",
+    "https://open.spotify.com/search/Sahira%20Wilds"
+   ],
+   [
+    "TikTok",
+    "https://tiktok.com/@sahira.wilds"
+   ],
+   [
+    "Escribiles",
+    "mailto:Sahirawilds@gmail.com"
+   ]
+  ]
+ },
+ {
+  "nombre": "The Monkey’s",
+  "genero": "Reggae y ska-jazz",
+  "estado": "activa",
+  "fotos": [
+   "foto-28148fc9.webp"
+  ],
+  "texto": "<p>Septeto dedicado a revivir y reinterpretar el sonido vibrante que nació en Jamaica. Su repertorio homenajea a figuras como Rico Rodriguez y The Skatalites, y combina la elegancia del jazz con la vitalidad del ska tradicional.</p><p>Metales de la época dorada, grooves sincopados e improvisación con swing crean un sonido cálido y bailable, para conocedores y para quienes lo descubren por primera vez.</p><ul><li>René Menegón: trombón tenor</li><li>Elián Stürtz: trombón tenor</li><li>Josías Stürtz: trompeta</li><li>Julián Monje: contrabajo</li><li>Pol Ferreyra: batería</li><li>Fernando Rubio: guitarra</li><li>Juampi Brutti: guitarra</li></ul>",
+  "links": [
+   [
+    "Instagram",
+    "https://instagram.com/the_monkeys_sf"
+   ]
+  ]
+ },
+ {
+  "nombre": "Astro Bonzo",
+  "genero": "Rock",
+  "estado": "activa",
+  "fotos": [
+   "foto-3d200a7a.webp",
+   "foto-a3ef0b48.webp"
+  ],
+  "texto": "<img alt=\"Logo de Astro Bonzo\" class=\"lg\" src=\"foto-a3ef0b48.webp\"/><p>Nació a principios de 2007, fundada por el guitarrista Cristian \"Matt Hungo\" Deicas junto a Agustín Ferrero, Francisco Russillo y Adrián Perren. Editó de forma independiente <em>Astro Bonzo</em> (2007), <em>Te llena de rock</em> (2010), <em>Electrocutar</em> (2015), el EP acústico <em>Refugio</em> (2016) y <em>Terrenal y galáctico</em> (2024).</p><p>Participó en la película <em>65/75: Comarca Beat</em>, sobre el nacimiento del rock santafesino, y según cuenta la banda, Andrés Calamaro la cita seguido entre sus favoritas. Volvió en 2020 con nueva formación y en 2025 regresó su cantante original.</p><ul><li>Agustín \"Flaco\" Ferrero: voz</li><li>Cristian Deicas: guitarra</li><li>Matías Ocampo: bajo</li><li>Pulpo Menna: batería</li></ul>",
+  "links": [
+   [
+    "Instagram",
+    "https://instagram.com/astro_bonzo"
+   ],
+   [
+    "Spotify",
+    "https://open.spotify.com/search/Astro%20Bonzo"
+   ]
+  ]
+ },
+ {
+  "nombre": "Carneviva",
+  "genero": "Rock del litoral",
+  "estado": "",
+  "fotos": [
+   "foto-64315273.webp",
+   "foto-a3d090d4.webp"
+  ],
+  "texto": "<img alt=\"Logo de Carneviva\" class=\"lg\" src=\"foto-a3d090d4.webp\"/><p>Letras provocadoras y un sonido propio dentro del rock. Se formó a comienzos de 1990 con Gustavo \"Tavo\" Angelini, Lucio Venturini y Daniel Ferronato, y sus giras llegaron a Córdoba, Buenos Aires y Brasil.</p><p>Discos: <em>Carneviva en carne viva</em> (1990), <em>En el límite de la piel</em> (1991), <em>Curtido</em> (1993), <em>Hígado de bronce, parte I</em> (2003) y <em>Vivo en el viento</em> (2008).</p><p>En 2007, tras unos años de pausa, volvió con Emiliano Yellati en bajo y Facundo Gorostiza en guitarra, y cerró el Festival de Primavera de Santa Fe ante 15 mil personas.</p>",
+  "links": [
+   [
+    "Spotify",
+    "https://open.spotify.com/search/Carneviva"
+   ]
+  ]
+ },
+ {
+  "nombre": "Santos Criminales",
+  "genero": "Rock santafesino",
+  "estado": "activa",
+  "fotos": [
+   "foto-628cb2c0.webp",
+   "foto-5345d8df.webp"
+  ],
+  "texto": "<img alt=\"Logo de Santos Criminales\" class=\"lg\" src=\"foto-5345d8df.webp\"/><p>Con base en el rock santafesino de los 90 y principios de los 2000, sus letras se inspiran en personajes y escenarios locales e internacionales, y en la llamada \"literatura maldita\".</p><p>En julio de 2025 lanzó <em>Genocidio Baby Rock (Capítulo 1)</em>, cuatro canciones propias grabadas, mezcladas y masterizadas en Santa Fe por Federico Teiler. Prepara el Capítulo 2, con otros cuatro temas.</p>",
+  "links": [
+   [
+    "Instagram",
+    "https://instagram.com/santos.criminales"
+   ],
+   [
+    "Spotify",
+    "https://open.spotify.com/search/Santos%20Criminales"
+   ]
+  ]
+ },
+ {
+  "nombre": "Cabezones",
+  "genero": "Rock alternativo",
+  "estado": "activa historica",
+  "fotos": [
+   "foto-2ff3a9d1.webp"
+  ],
+  "texto": "<p>Nace en 1991, con raíces en el hardcore punk. En 1998 se muda a Buenos Aires y edita <em>Alas</em>, producido por Zeta Bosio, que marca un sonido más pesado y oscuro. Giró por México, tocó en Rock al Parque (Colombia) y en Obras. Con César Andino al frente, rearmó la formación en Santa Fe y en 2022 llegó al Quilmes Rock.</p><p>Integrantes:</p><ul><li>César Andino: voz</li><li>Eugenio Jauchen: guitarra líder</li><li>Ariel Pierini: guitarra</li><li>Nano Bernardi: bajo</li><li>Nicolás Fernández: batería</li><li>Nicolás López Soto: teclados</li></ul>",
+  "links": [
+   [
+    "Instagram",
+    "https://www.instagram.com/cabezonesofficial"
+   ],
+   [
+    "YouTube",
+    "https://youtube.com/@cabezonesoficial"
+   ]
+  ]
+ },
+ {
+  "nombre": "La Cruda",
+  "genero": "Rock",
+  "estado": "historica",
+  "fotos": [
+   "foto-96ff1b3e.webp"
+  ],
+  "texto": "<p>Se formó a fines de 1995 en barrio Guadalupe y al año siguiente grabó su primer disco. Compartió escenarios con Divididos, Catupecu Machu y Motörhead, entre otros. En 2006 salió <em>Mente en Cuero</em> y en 2008 entró en un impasse. Volvió en reuniones puntuales, como la de 2017 en la Estación Belgrano ante más de 4000 personas.</p><p>Formación original:</p><ul><li>Rodrigo «Negro» González: voz</li><li>Tristán Ulla: guitarra</li><li>Javier «Mono» Farelli: batería</li><li>Martín Zaragozi</li><li>Leonardo Moscovich</li></ul>",
+  "links": []
+ }
+];
