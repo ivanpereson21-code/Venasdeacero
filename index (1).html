@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Venas de Acero — Archivo de Bandas de Santa Fe</title>
+  <style>
+    :root {
+      --bg: #0f0f12;
+      --card: #18181f;
+      --border: #2c2c38;
+      --text: #e8e8ee;
+      --muted: #9a9aa8;
+      --accent: #e63946;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+
+    header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    header p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-top: 0.25rem;
+    }
+
+    details.banda {
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      margin-bottom: 1.25rem;
+      overflow: hidden;
+    }
+
+    details.banda summary {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      padding: 1rem 1.25rem;
+      cursor: pointer;
+      list-style: none;
+      background-color: rgba(255, 255, 255, 0.02);
+      transition: background-color 0.2s ease;
+    }
+
+    details.banda summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details.banda summary:hover {
+      background-color: rgba(230, 57, 70, 0.1);
+    }
+
+    .banda-nombre {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .banda-meta {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    article.ficha {
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 1.5rem;
+      padding: 1.25rem;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 680px) {
+      article.ficha {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    figure {
+      margin: 0;
+    }
+
+    figure img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+
+    figcaption {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 0.4rem;
+      text-align: center;
+    }
+
+    .ficha-datos p {
+      margin-bottom: 0.75rem;
+    }
+
+    .ficha-datos strong {
+      color: #ffffff;
+    }
+
+    .ficha-bio {
+      color: #d6d6e0;
+      margin-top: 0.5rem;
+    }
+
+    .ficha-galeria {
+      margin-top: 1.25rem;
+      max-width: 420px;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 3rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Venas de Acero</h1>
+      <p>Archivo de Bandas de Santa Fe · Historia, discos y escenas locales</p>
+    </header>
+
+    <main>
+      <details class="banda" id="tramontinas" open>
+        <summary>
+          <span class="banda-nombre">Tramontinas</span>
+          <span class="banda-meta">Santa Fe · Punk / Ska / Reggae / Hardcore</span>
+        </summary>
+
+        <article class="ficha">
+          <figure class="ficha-foto">
+            <img src="img/1000292500_2.jpg" alt="Tapa del disco A degüello de Tramontinas" loading="lazy">
+            <figcaption>Tramontinas · Arte de tapa de <em>A degüello</em></figcaption>
+          </figure>
+
+          <div class="ficha-datos">
+            <p><strong>Ciudad / Localidad:</strong> Santa Fe</p>
+            <p><strong>Género / Estilo:</strong> Punk / Ska / Reggae / Hardcore</p>
+            <p><strong>Formación (etapa 2010):</strong> Hugo (voz), Palmera (batería), Porra (bajo, ex Antepolíticos y Lelo Orquesta), Monchi (guitarra, Poka Difusión y Lelo Orquesta), Alan (guitarra).</p>
+            <p class="ficha-bio">
+              Formados en 1994 —abriendo nada menos que para Los Palmeras—, Tramontinas arrancó con un punk rock crudo de raíz hardcore y oi!, grabando los demos <em>Llanto urbano</em> y <em>Más agitación</em> y compartiendo escenario con Massacre. Tras un parate de casi tres años, volvieron en 2002 sumando ska y reggae, registraron <em>Romper</em> (8 temas, diciembre de 2004) y en febrero de 2008 entraron a grabar <em>A degüello</em>. Después de nuevas pausas y rotaciones, en marzo de 2010 retomaron la marcha con esta formación.
+            </p>
+
+            <div class="ficha-galeria">
+              <figure>
+                <img src="img/1000292499_2.jpg" alt="Tramontinas en vivo, foto en blanco y negro" loading="lazy">
+                <figcaption>En vivo · Archivo Venas de Acero</figcaption>
+              </figure>
+            </div>
+          </div>
+        </article>
+      </details>
+    </main>
+
+    <footer>
+      <p>Venas de Acero · Santa Fe, Argentina</p>
+    </footer>
+  </div>
+</body>
+</html>
